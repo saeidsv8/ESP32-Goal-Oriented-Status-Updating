@@ -1,0 +1,11 @@
+Time slot: 1  Estimate: 1
+Time slot: 6  Estimate: 0
+Time slot: 10  Estimate: 1
+Time slot: 20  Estimate: 1
+Time slot: 23  Estimate: 0
+Time slot: 26  Estimate: 1
+Time slot: 28  Estimate: 0
+Time slot: 34  Estimate: 1
+Time slot: 43  Estimate: 0
+Time slot: 49  Estimate: 1
+Time slot: 53  Estimate: 0

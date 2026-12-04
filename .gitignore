@@ -1,0 +1,8 @@
+# Local configuration and generated logs
+secrets.h
+*.local.h
+__pycache__/
+*.pyc
+.venv/
+/Python/Source.txt
+/Python/Receiver.txt

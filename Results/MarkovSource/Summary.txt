@@ -1,0 +1,7 @@
+Number of slots: 58
+Total error: 0
+Total transmissions: 11
+Total receptions: 11
+Average error: 0.0
+Average transmission rate: 0.1896551724137931
+Packet delivery ratio: 1.0
